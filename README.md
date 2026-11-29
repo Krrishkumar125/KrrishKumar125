@@ -1,13 +1,17 @@
 <a href="https://www.krrishkumar.me">
-  <img src="./assets/banner.svg" width="100%" alt="Krrish Kumar — Backend & AI Engineer. I build the systems behind intelligent products. Status: Parivar AI being redeployed, 9 npm packages shipped, RAG in progress. Open to backend and AI roles." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Krrish Kumar, Backend and AI Engineer. I build the systems behind intelligent products. Status: Parivar AI being redeployed, 9 npm packages shipped, RAG in progress. Open to backend and AI roles." />
+</picture>
 </a>
 
 <p align="center">
-  <a href="https://www.krrishkumar.me"><img src="https://img.shields.io/badge/Portfolio-krrishkumar.me-1C1C1A?style=for-the-badge&labelColor=121211&logo=googlechrome&logoColor=FB923C" alt="Portfolio" /></a>
-  <a href="https://www.krrishkumar.me/resume.pdf"><img src="https://img.shields.io/badge/Résumé-PDF-1C1C1A?style=for-the-badge&labelColor=121211&logo=readdotcv&logoColor=FB923C" alt="Résumé" /></a>
-  <a href="https://www.linkedin.com/in/krrishkumar125"><img src="https://img.shields.io/badge/LinkedIn-krrishkumar125-1C1C1A?style=for-the-badge&labelColor=121211" alt="LinkedIn" /></a>
-  <a href="https://x.com/KrrishKumar2028"><img src="https://img.shields.io/badge/X-@KrrishKumar2028-1C1C1A?style=for-the-badge&labelColor=121211&logo=x&logoColor=FB923C" alt="X" /></a>
-  <a href="mailto:krrishkumar200803@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-1C1C1A?style=for-the-badge&labelColor=121211&logo=gmail&logoColor=FB923C" alt="Email" /></a>
+  <kbd><a href="https://www.krrishkumar.me">&nbsp;Portfolio&nbsp;</a></kbd>&nbsp;
+  <kbd><a href="https://www.krrishkumar.me/resume.pdf">&nbsp;Résumé&nbsp;</a></kbd>&nbsp;
+  <kbd><a href="https://www.linkedin.com/in/krrishkumar125">&nbsp;LinkedIn&nbsp;</a></kbd>&nbsp;
+  <kbd><a href="https://x.com/KrrishKumar2028">&nbsp;X&nbsp;</a></kbd>&nbsp;
+  <kbd><a href="mailto:krrishkumar200803@gmail.com">&nbsp;Email&nbsp;</a></kbd>
 </p>
 
 <p align="center">
@@ -15,33 +19,47 @@
   Co-founder of <a href="https://www.parivarai.in"><b>Parivar AI</b></a> (launched on Google Play, being redeployed) · 9 open-source npm packages · studying MIT 6.824 and DDIA.
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img src="./assets/stack-dark.svg" width="100%" alt="Stack. Production: Node.js, TypeScript, Express, Fastify, Redis, BullMQ, RabbitMQ, MongoDB, MySQL, Socket.IO, Docker, JWT, Zod, Microservices, LLM APIs. Hands-on: Python, FastAPI, RAG, Embeddings, Vector search, Tool calling, AWS EC2/S3, Nginx, Next.js, React." />
+</picture>
+
 ## 01 · Selected work
 
-<p>
-  <a href="https://www.parivarai.in">
-    <img src="./assets/parivar-ai.svg" width="100%" alt="Parivar AI — launched on Google Play, being redeployed. An AI companion for Indian families: talk to Maa, Papa, or Dadi in Hindi, by chat or voice call. I built the Node.js backend; my co-founder built the Flutter app. Stack: Node.js, LLM APIs, text-to-speech, Flutter." />
-  </a>
-</p>
+<a href="https://www.parivarai.in">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/parivar-ai.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/parivar-ai-light.svg" />
+  <img src="./assets/parivar-ai.svg" width="100%" alt="Parivar AI: launched on Google Play, being redeployed. An AI companion for Indian families: talk to Maa, Papa, or Dadi in Hindi, by chat or voice call. I built the Node.js backend; my co-founder built the Flutter app. Stack: Node.js, LLM APIs, text-to-speech, Flutter." />
+</picture>
+</a>
 
-<p>
-  <a href="https://github.com/Krrishkumar125/RideWave-Real-Time-Ride-Matching-System">
-    <img src="./assets/ridewave.svg" width="100%" alt="RideWave — real-time ride matching. One GEORADIUS query finds every nearby driver; offers go only to addressed sockets, with zero broadcasts. Stack: Redis GEO, Socket.IO, MongoDB, Express." />
-  </a>
-</p>
+<a href="https://github.com/Krrishkumar125/AlgoForge-Backend">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/algoforge-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/algoforge-light.svg" />
+  <img src="./assets/algoforge-dark.svg" width="100%" alt="AlgoForge: a LeetCode-style judge. Each submission runs in a fresh Docker container capped at 256 MB with a 2 second output timeout, in Python, Java or C++, and the verdict is pushed live over Socket.IO." />
+</picture>
+</a>
 
-<p>
-  <a href="https://github.com/Krrishkumar125/Airline-Booking-Management-System">
-    <img src="./assets/airline.svg" width="100%" alt="Airline Booking System — five microservices, each owning its models and migrations; email is asynchronous via RabbitMQ so a booking never waits on it. Stack: RabbitMQ, MySQL, Sequelize, API gateway, JWT." />
-  </a>
-</p>
+<a href="https://github.com/Krrishkumar125/RideWave-Real-Time-Ride-Matching-System">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ridewave-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/ridewave-light.svg" />
+  <img src="./assets/ridewave-dark.svg" width="100%" alt="RideWave: real-time ride matching. One GEORADIUS query finds every nearby driver; offers go only to addressed sockets, with zero broadcasts." />
+</picture>
+</a>
 
-<p>
-  <a href="https://github.com/Krrishkumar125/AlgoForge-Backend">
-    <img src="./assets/algoforge.svg" width="100%" alt="AlgoForge — a LeetCode-style judge that runs code in a Docker sandbox capped at 256 MB and 2 seconds, in Python, Java, C++ and JavaScript, and pushes verdicts live. Stack: TypeScript, Fastify, BullMQ, Docker, Socket.IO." />
-  </a>
-</p>
+<a href="https://github.com/Krrishkumar125/Airline-Booking-Management-System">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/airline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/airline-light.svg" />
+  <img src="./assets/airline-dark.svg" width="100%" alt="Airline Booking System: five microservices, each owning its models and migrations; email is asynchronous via RabbitMQ so a booking never waits on it." />
+</picture>
+</a>
 
-<sub>Links: <a href="https://play.google.com/store/apps/details?id=com.kindredAI.parivar_ai_app">Parivar AI on Google Play</a> · <a href="https://github.com/Krrishkumar125/RideWave-Real-Time-Ride-Matching-System">RideWave</a> · <a href="https://github.com/Krrishkumar125/Airline-Booking-Management-System">Airline Booking</a> · <a href="https://github.com/Krrishkumar125/AlgoForge-Backend">AlgoForge</a>. Numbers are properties of the code (service counts, sandbox limits, query shape), read from the source, not traffic or user figures.</sub>
+<sub>Numbers are properties of the code (service counts, sandbox limits, query shape), read from the source, not traffic or user figures. Links: <a href="https://play.google.com/store/apps/details?id=com.kindredAI.parivar_ai_app">Parivar AI on Google Play</a> · <a href="https://github.com/Krrishkumar125/AlgoForge-Backend">AlgoForge</a> · <a href="https://github.com/Krrishkumar125/RideWave-Real-Time-Ride-Matching-System">RideWave</a> · <a href="https://github.com/Krrishkumar125/Airline-Booking-Management-System">Airline Booking</a></sub>
 
 ## 02 · Under the hood
 
@@ -146,33 +164,137 @@ flowchart LR
 | [Auth Service](https://github.com/Krrishkumar125/Auth_Service) | Sign-up and login service with secure tokens | Node.js · Express · MySQL |
 | [API Gateway](https://github.com/Krrishkumar125/API_GATEWAY) | Front door for the airline services: rate limits and auth checks | Node.js · Express · http-proxy-middleware |
 
-## 03 · Open source
+## 03 · Nine packages on npm
 
-Small tools for problems I kept hitting in backend work. All on [npm](https://www.npmjs.com/~krrishkumar125).
+Small tools for problems I kept hitting in backend work. Versions below are live from npm. All on [npm](https://www.npmjs.com/~krrishkumar125).
 
-| Package | What it does |
-|:--|:--|
-| [`webhook-crash-lab`](https://github.com/Krrishkumar125/webhook-crash-lab) [![npm](https://img.shields.io/npm/v/webhook-crash-lab?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/webhook-crash-lab) | Crash-test Stripe/GitHub webhook handlers: duplicate, concurrent, out-of-order, forged, stale deliveries, then assert business state |
-| [`webhook-crash-lab-mcp`](https://github.com/Krrishkumar125/webhook-crash-lab-mcp) [![npm](https://img.shields.io/npm/v/webhook-crash-lab-mcp?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/webhook-crash-lab-mcp) | MCP server + Claude Code plugin + Codex skill: an agent runs the lab, fixes, re-runs |
-| [`eslint-plugin-webhook-safety`](https://github.com/Krrishkumar125/eslint-plugin-webhook-safety) [![npm](https://img.shields.io/npm/v/eslint-plugin-webhook-safety?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/eslint-plugin-webhook-safety) | Lint rules: raw body, signature checks, idempotency, BullMQ jobId |
-| [`eslint-plugin-bullmq`](https://github.com/Krrishkumar125/eslint-plugin-bullmq) [![npm](https://img.shields.io/npm/v/eslint-plugin-bullmq?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/eslint-plugin-bullmq) | Lint rules for BullMQ production pitfalls |
-| [`create-bullmq-app`](https://github.com/Krrishkumar125/create-bullmq-app) [![npm](https://img.shields.io/npm/v/create-bullmq-app?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/create-bullmq-app) | Scaffold a BullMQ + TypeScript service: API, workers, graceful shutdown, Docker |
-| [`zod-india`](https://github.com/Krrishkumar125/zod-india) [![npm](https://img.shields.io/npm/v/zod-india?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/zod-india) | Zod schemas for GSTIN (with checksum), PAN, IFSC, UPI, Aadhaar, PIN |
-| [`secret-blast-radius`](https://github.com/Krrishkumar125/secret-blast-radius) [![npm](https://img.shields.io/npm/v/secret-blast-radius?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/secret-blast-radius) | Find which credentials a malicious npm install could steal, then get an ordered rotation plan. Read only, offline |
-| [`claim-once`](https://github.com/Krrishkumar125/claim-once) [![npm](https://img.shields.io/npm/v/claim-once?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/claim-once) | Run a side effect at most once per key across workers with Redis: leases, fencing tokens and an explicit in_doubt state |
-| [`llm-pacer`](https://github.com/Krrishkumar125/llm-pacer) [![npm](https://img.shields.io/npm/v/llm-pacer?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/llm-pacer) | One shared RPM, TPM and concurrency budget for LLM API calls across every worker, backed by Redis |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Krrishkumar125/webhook-crash-lab">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pkg-webhook-crash-lab-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pkg-webhook-crash-lab-light.svg" />
+  <img src="./assets/pkg-webhook-crash-lab-dark.svg" width="100%" alt="webhook-crash-lab: Crash-test webhook handlers with duplicate, concurrent, out-of-order and forged deliveries." />
+</picture>
+</a>
+<br/>
+<a href="https://www.npmjs.com/package/webhook-crash-lab"><img src="https://img.shields.io/npm/v/webhook-crash-lab?style=flat-square&color=FB923C&labelColor=1C1C1A&label=npm" alt="webhook-crash-lab version on npm" /></a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Krrishkumar125/webhook-crash-lab-mcp">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pkg-webhook-crash-lab-mcp-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pkg-webhook-crash-lab-mcp-light.svg" />
+  <img src="./assets/pkg-webhook-crash-lab-mcp-dark.svg" width="100%" alt="webhook-crash-lab-mcp: MCP server that runs the crash lab from your editor and re-runs until the handler survives." />
+</picture>
+</a>
+<br/>
+<a href="https://www.npmjs.com/package/webhook-crash-lab-mcp"><img src="https://img.shields.io/npm/v/webhook-crash-lab-mcp?style=flat-square&color=FB923C&labelColor=1C1C1A&label=npm" alt="webhook-crash-lab-mcp version on npm" /></a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Krrishkumar125/secret-blast-radius">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pkg-secret-blast-radius-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pkg-secret-blast-radius-light.svg" />
+  <img src="./assets/pkg-secret-blast-radius-dark.svg" width="100%" alt="secret-blast-radius: See which credentials a malicious npm install could steal, then get an ordered rotation plan." />
+</picture>
+</a>
+<br/>
+<a href="https://www.npmjs.com/package/secret-blast-radius"><img src="https://img.shields.io/npm/v/secret-blast-radius?style=flat-square&color=FB923C&labelColor=1C1C1A&label=npm" alt="secret-blast-radius version on npm" /></a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Krrishkumar125/claim-once">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pkg-claim-once-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pkg-claim-once-light.svg" />
+  <img src="./assets/pkg-claim-once-dark.svg" width="100%" alt="claim-once: Run a side effect at most once per key across workers: leases, fencing tokens, in_doubt state." />
+</picture>
+</a>
+<br/>
+<a href="https://www.npmjs.com/package/claim-once"><img src="https://img.shields.io/npm/v/claim-once?style=flat-square&color=FB923C&labelColor=1C1C1A&label=npm" alt="claim-once version on npm" /></a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Krrishkumar125/llm-pacer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pkg-llm-pacer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pkg-llm-pacer-light.svg" />
+  <img src="./assets/pkg-llm-pacer-dark.svg" width="100%" alt="llm-pacer: One shared RPM, TPM and concurrency budget for LLM API calls across every worker." />
+</picture>
+</a>
+<br/>
+<a href="https://www.npmjs.com/package/llm-pacer"><img src="https://img.shields.io/npm/v/llm-pacer?style=flat-square&color=FB923C&labelColor=1C1C1A&label=npm" alt="llm-pacer version on npm" /></a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Krrishkumar125/zod-india">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pkg-zod-india-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pkg-zod-india-light.svg" />
+  <img src="./assets/pkg-zod-india-dark.svg" width="100%" alt="zod-india: Zod schemas for GSTIN, PAN, Aadhaar, IFSC and UPI, with checksums and lakh/crore." />
+</picture>
+</a>
+<br/>
+<a href="https://www.npmjs.com/package/zod-india"><img src="https://img.shields.io/npm/v/zod-india?style=flat-square&color=FB923C&labelColor=1C1C1A&label=npm" alt="zod-india version on npm" /></a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Krrishkumar125/create-bullmq-app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pkg-create-bullmq-app-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pkg-create-bullmq-app-light.svg" />
+  <img src="./assets/pkg-create-bullmq-app-dark.svg" width="100%" alt="create-bullmq-app: Scaffold a BullMQ + TypeScript service: Hono, Express or Fastify, workers, Bull Board." />
+</picture>
+</a>
+<br/>
+<a href="https://www.npmjs.com/package/create-bullmq-app"><img src="https://img.shields.io/npm/v/create-bullmq-app?style=flat-square&color=FB923C&labelColor=1C1C1A&label=npm" alt="create-bullmq-app version on npm" /></a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Krrishkumar125/eslint-plugin-bullmq">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pkg-eslint-plugin-bullmq-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pkg-eslint-plugin-bullmq-light.svg" />
+  <img src="./assets/pkg-eslint-plugin-bullmq-dark.svg" width="100%" alt="eslint-plugin-bullmq: Lint rules for BullMQ production pitfalls: error listeners, connections, jobId dedupe." />
+</picture>
+</a>
+<br/>
+<a href="https://www.npmjs.com/package/eslint-plugin-bullmq"><img src="https://img.shields.io/npm/v/eslint-plugin-bullmq?style=flat-square&color=FB923C&labelColor=1C1C1A&label=npm" alt="eslint-plugin-bullmq version on npm" /></a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Krrishkumar125/eslint-plugin-webhook-safety">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pkg-eslint-plugin-webhook-safety-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pkg-eslint-plugin-webhook-safety-light.svg" />
+  <img src="./assets/pkg-eslint-plugin-webhook-safety-dark.svg" width="100%" alt="eslint-plugin-webhook-safety: Lint rules for webhook handlers: raw body, signature checks and idempotency." />
+</picture>
+</a>
+<br/>
+<a href="https://www.npmjs.com/package/eslint-plugin-webhook-safety"><img src="https://img.shields.io/npm/v/eslint-plugin-webhook-safety?style=flat-square&color=FB923C&labelColor=1C1C1A&label=npm" alt="eslint-plugin-webhook-safety version on npm" /></a>
+</td>
+</tr>
+</table>
 
-**Fixes sent upstream:** [MikroORM #8498](https://github.com/mikro-orm/mikro-orm/pull/8498) · [Payload #18956](https://github.com/payloadcms/payload/pull/18956) · [graphile/worker #648](https://github.com/graphile/worker/pull/648) · [json-server #1781](https://github.com/typicode/json-server/pull/1781)
+## 04 · Merged upstream
 
-## 04 · Experience
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/merged-light.svg" />
+  <img src="./assets/merged-dark.svg" width="100%" alt="Merged upstream pull requests: hol-guard #5695, secret-blast-radius command extension, shipped in v3.60.0; postgres.js #1315; mikro-orm #8498, #8506 and #8527; hol-guard #6868." />
+</picture>
+
+<sub>Read them: <a href="https://github.com/hashgraph-online/hol-guard/pull/5695">hol-guard #5695</a> · <a href="https://github.com/porsager/postgres/pull/1315">postgres.js #1315</a> · <a href="https://github.com/mikro-orm/mikro-orm/pull/8498">mikro-orm #8498</a> · <a href="https://github.com/mikro-orm/mikro-orm/pull/8506">#8506</a> · <a href="https://github.com/mikro-orm/mikro-orm/pull/8527">#8527</a> · <a href="https://github.com/hashgraph-online/hol-guard/pull/6868">hol-guard #6868</a>. In review: <a href="https://github.com/payloadcms/payload/pull/18956">Payload #18956</a> · <a href="https://github.com/graphile/worker/pull/648">graphile/worker #648</a> · <a href="https://github.com/typicode/json-server/pull/1781">json-server #1781</a></sub>
+
+## 05 · Experience
 
 | When | Role | Highlights |
 |:--|:--|:--|
-| Dec 2025 – now | **Co-founder, Backend/AI** · Parivar AI | Built the Node.js AI backend (Gemini → OpenAI → Groq fallback, pgvector memory, LiveKit voice calls); launched on Google Play, now being redeployed |
-| Oct – Dec 2025 | **Backend Developer Intern** · Rablo | REST APIs in Node.js + MongoDB; JWT auth and access control on every protected route; monolith refactored into controller/service layers |
-| 2022 – 2026 | **B.Tech, CSE (AI/ML)** · AKGEC, Ghaziabad | |
+| Dec 2025 to now | **Co-founder, Backend/AI** · Parivar AI | Built the Node.js AI backend (Gemini → OpenAI → Groq fallback, pgvector memory, LiveKit voice calls); launched on Google Play, now being redeployed |
+| Oct to Dec 2025 | **Backend Developer Intern** · Rablo | REST APIs in Node.js + MongoDB; JWT auth and access control on every protected route; monolith refactored into controller/service layers |
+| 2022 to 2026 | **B.Tech, CSE (AI/ML)** · AKGEC, Ghaziabad | |
 
-## 05 · Skills, by evidence
+## 06 · Skills, by evidence
 
 **Production** = used in shipped products or public working systems · **Hands-on** = actively building with it
 
@@ -186,7 +308,7 @@ Small tools for problems I kept hitting in backend work. All on [npm](https://ww
 
 **Languages:** JavaScript · TypeScript · C++ · Python *(hands-on)* · **Product surface:** Flutter · Next.js · React · Tailwind CSS
 
-## 06 · AI engineering, on a backend foundation
+## 07 · AI engineering, on a backend foundation
 
 Same rules as the backend work: behind a service boundary, measured, and honest about maturity.
 
@@ -197,7 +319,7 @@ Same rules as the backend work: behind a service boundary, measured, and honest 
 
 <sub>The full maturity-labelled AI skill map (49 items) is on <a href="https://www.krrishkumar.me/#ai">krrishkumar.me</a>.</sub>
 
-## 07 · How I build
+## 08 · How I build
 
 1. **Latency is a feature.** If the user doesn't need to wait for it, it goes on a queue. Emails, code runs, and AI calls happen in the background.
 2. **Design for failure.** One slow dependency should delay a task, not break the product.
@@ -214,7 +336,11 @@ Same rules as the backend work: behind a service boundary, measured, and honest 
 <br/>
 
 <a href="mailto:krrishkumar200803@gmail.com">
-  <img src="./assets/contact.svg" width="100%" alt="Let's build something that works at scale. Email krrishkumar200803@gmail.com; I reply within a day. Open to backend, AI and founding-engineer roles." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contact-light.svg" />
+  <img src="./assets/contact-dark.svg" width="100%" alt="Let's build something that works at scale. Email krrishkumar200803@gmail.com; I reply within a day. Open to backend, AI and founding-engineer roles." />
+</picture>
 </a>
 
 <p align="center">

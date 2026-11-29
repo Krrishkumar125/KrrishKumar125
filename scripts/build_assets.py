@@ -32,6 +32,10 @@ FAMILIES = {
 }
 
 
+# Only embed a family when some element in the SVG uses its class.
+CLASS_FOR = {"Geist": "sans", "Geist Mono": "mono"}
+
+
 def find_font(prefix: str, exclude: str | None) -> Path | None:
     hits = [
         p for p in FONT_DIR.rglob("*.ttf")
@@ -82,7 +86,7 @@ def main() -> int:
             f'@font-face{{font-family:"{family}";font-weight:100 900;font-display:block;'
             f'src:url(data:font/woff2;base64,{subset_woff2(path, text)}) format("woff2")}}'
             for family, path in fonts.items()
-            if path
+            if path and f'class="{CLASS_FOR[family]}"' in svg
         )
         out = svg.replace("<defs>", f"<defs><style>{faces}</style>", 1) if faces else svg
         (OUT / src.name).write_text(out, encoding="utf-8")
