@@ -1,5 +1,5 @@
 <a href="https://www.krrishkumar.me">
-  <img src="./assets/banner.svg" width="100%" alt="Krrish Kumar — Backend & AI Engineer. I build the systems behind intelligent products. Status: Parivar AI being redeployed, 6 npm packages shipped, RAG in progress. Open to backend and AI roles." />
+  <img src="./assets/banner.svg" width="100%" alt="Krrish Kumar — Backend & AI Engineer. I build the systems behind intelligent products. Status: Parivar AI being redeployed, 9 npm packages shipped, RAG in progress. Open to backend and AI roles." />
 </a>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <p align="center">
   I work on the layer users never see (APIs, queues, and the wiring between services) and ship AI on top of it.<br/>
-  Co-founder of <a href="https://www.parivarai.in"><b>Parivar AI</b></a> (launched on Google Play, being redeployed) · 6 open-source npm packages · studying MIT 6.824 and DDIA.
+  Co-founder of <a href="https://www.parivarai.in"><b>Parivar AI</b></a> (launched on Google Play, being redeployed) · 9 open-source npm packages · studying MIT 6.824 and DDIA.
 </p>
 
 ## 01 · Selected work
@@ -158,6 +158,9 @@ Small tools for problems I kept hitting in backend work. All on [npm](https://ww
 | [`eslint-plugin-bullmq`](https://github.com/Krrishkumar125/eslint-plugin-bullmq) [![npm](https://img.shields.io/npm/v/eslint-plugin-bullmq?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/eslint-plugin-bullmq) | Lint rules for BullMQ production pitfalls |
 | [`create-bullmq-app`](https://github.com/Krrishkumar125/create-bullmq-app) [![npm](https://img.shields.io/npm/v/create-bullmq-app?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/create-bullmq-app) | Scaffold a BullMQ + TypeScript service: API, workers, graceful shutdown, Docker |
 | [`zod-india`](https://github.com/Krrishkumar125/zod-india) [![npm](https://img.shields.io/npm/v/zod-india?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/zod-india) | Zod schemas for GSTIN (with checksum), PAN, IFSC, UPI, Aadhaar, PIN |
+| [`secret-blast-radius`](https://github.com/Krrishkumar125/secret-blast-radius) [![npm](https://img.shields.io/npm/v/secret-blast-radius?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/secret-blast-radius) | Find which credentials a malicious npm install could steal, then get an ordered rotation plan. Read only, offline |
+| [`claim-once`](https://github.com/Krrishkumar125/claim-once) [![npm](https://img.shields.io/npm/v/claim-once?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/claim-once) | Run a side effect at most once per key across workers with Redis: leases, fencing tokens and an explicit in_doubt state |
+| [`llm-pacer`](https://github.com/Krrishkumar125/llm-pacer) [![npm](https://img.shields.io/npm/v/llm-pacer?style=flat-square&color=FB923C&labelColor=121211&label=)](https://www.npmjs.com/package/llm-pacer) | One shared RPM, TPM and concurrency budget for LLM API calls across every worker, backed by Redis |
 
 **Fixes sent upstream:** [MikroORM #8498](https://github.com/mikro-orm/mikro-orm/pull/8498) · [Payload #18956](https://github.com/payloadcms/payload/pull/18956) · [graphile/worker #648](https://github.com/graphile/worker/pull/648) · [json-server #1781](https://github.com/typicode/json-server/pull/1781)
 
