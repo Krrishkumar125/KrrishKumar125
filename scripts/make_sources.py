@@ -306,6 +306,13 @@ def pkg_card(t: dict, i: int, name: str, tag: str, desc: str) -> str:
 
 # ---------------------------------------------------------------- merged upstream
 MERGED = [
+    ("changesets", "#2382", "Find the commit that adds a file without git log --follow", "21 DEC 2026", ""),
+    ("pg-boss", "#1064", "Wait for a running heartbeat before settling a batch", "18 DEC 2026", ""),
+    ("graphile/worker", "#649", "Add a dedicated page for the local queue options", "13 DEC 2026", ""),
+    ("psycopg", "#1518", "Add PGconn.ssl_attribute() and ssl_attribute_names", "12 DEC 2026", ""),
+    ("h3", "#1705", "Stop sharing a pending lazy handler load between requests", "11 DEC 2026", ""),
+    ("datacontract-cli", "#1863", "Run MySQL checks on the server instead of copying the table", "07 DEC 2026", ""),
+    ("pg-boss", "#1024", "Wake workers when every racing group fetch gives its job back", "01 DEC 2026", ""),
     ("hol-guard", "#5695", "Add the secret-blast-radius command extension", "17 NOV 2026", "shipped in v3.60.0"),
     ("postgres.js", "#1315", "Reject waiting queries when a connection error has no stack", "11 NOV 2026", ""),
     ("mikro-orm", "#8498", "Keep element type modifiers when introspecting array columns", "04 NOV 2026", ""),
