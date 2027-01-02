@@ -10,7 +10,7 @@
 </p>
 
 <!-- profile:activity -->
-<a href="https://github.com/Krrishkumar125?tab=overview"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/profile/activity-small-dark.svg"><source media="(max-width: 620px)" srcset="./assets/profile/activity-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/activity-dark.svg"><img width="100%" src="./assets/profile/activity-light.svg" alt="02 Jan 2026 to 01 Jan 2027 on GitHub. 1,874 contributions on 172 active days. The longest streak was 47 days, shown in orange."></picture></a>
+<a href="https://github.com/Krrishkumar125?tab=overview"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/profile/activity-small-dark.svg"><source media="(max-width: 620px)" srcset="./assets/profile/activity-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/activity-dark.svg"><img width="100%" src="./assets/profile/activity-light.svg" alt="03 Jan 2026 to 02 Jan 2027 on GitHub. 1,891 contributions on 173 active days. The longest streak was 47 days, shown in orange."></picture></a>
 <!-- /profile:activity -->
 
 ## Selected projects
@@ -31,7 +31,7 @@
 ## Merged pull requests
 
 <!-- profile:merges -->
-<a href="https://github.com/datacontract/datacontract-cli/pull/1863#issuecomment-7418197580"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/profile/merges-small-dark.svg"><source media="(max-width: 620px)" srcset="./assets/profile/merges-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/merges-dark.svg"><img width="100%" src="./assets/profile/merges-light.svg" alt="17 public pull requests merged in 10 external repositories. DataContract CLI #1863, maintainer benchmark on one MAX rule, 1M rows and 50 columns. Baseline 10.2 s and 970 MB. My PR 1.2 s and 211 MB. With aggregate pushdown 0.5 s and 208 MB."></picture></a>
+<a href="https://github.com/datacontract/datacontract-cli/pull/1863#issuecomment-7418197580"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/profile/merges-small-dark.svg"><source media="(max-width: 620px)" srcset="./assets/profile/merges-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/merges-dark.svg"><img width="100%" src="./assets/profile/merges-light.svg" alt="19 public pull requests merged in 12 external repositories. DataContract CLI #1863, maintainer benchmark on one MAX rule, 1M rows and 50 columns. Baseline 10.2 s and 970 MB. My PR 1.2 s and 211 MB. With aggregate pushdown 0.5 s and 208 MB."></picture></a>
 <!-- /profile:merges -->
 
 | Project | Merged changes |
@@ -51,18 +51,18 @@
 ## npm packages
 
 <!-- profile:npm -->
-**[9 packages](https://www.npmjs.com/~krrishkumar125)** · **5,643 downloads** · 02&nbsp;Dec&nbsp;2026&nbsp;–&nbsp;31&nbsp;Dec&nbsp;2026
+**[9 packages](https://www.npmjs.com/~krrishkumar125)** · **5,562 downloads** · 03&nbsp;Dec&nbsp;2026&nbsp;–&nbsp;01&nbsp;Jan&nbsp;2027
 
 <p align="center">
-<a href="https://www.npmjs.com/package/claim-once"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-claim-once-dark.svg"><img width="274" src="./assets/profile/npm-claim-once-light.svg" alt="claim-once — Deduplicate Redis jobs. 342 downloads in 30 days."></picture></a>
-<a href="https://www.npmjs.com/package/llm-pacer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-llm-pacer-dark.svg"><img width="274" src="./assets/profile/npm-llm-pacer-light.svg" alt="llm-pacer — Limit LLM requests across workers. 519 downloads in 30 days."></picture></a>
-<a href="https://www.npmjs.com/package/secret-blast-radius"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-secret-blast-radius-dark.svg"><img width="274" src="./assets/profile/npm-secret-blast-radius-light.svg" alt="secret-blast-radius — Audit npm install exposure. 858 downloads in 30 days."></picture></a>
-<a href="https://www.npmjs.com/package/webhook-crash-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-webhook-crash-lab-dark.svg"><img width="274" src="./assets/profile/npm-webhook-crash-lab-light.svg" alt="webhook-crash-lab — Replay failed webhook deliveries. 759 downloads in 30 days."></picture></a>
-<a href="https://www.npmjs.com/package/webhook-crash-lab-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-webhook-crash-lab-mcp-dark.svg"><img width="274" src="./assets/profile/npm-webhook-crash-lab-mcp-light.svg" alt="webhook-crash-lab-mcp — Test webhooks from an AI agent. 898 downloads in 30 days."></picture></a>
-<a href="https://www.npmjs.com/package/eslint-plugin-webhook-safety"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-eslint-plugin-webhook-safety-dark.svg"><img width="274" src="./assets/profile/npm-eslint-plugin-webhook-safety-light.svg" alt="eslint-plugin-webhook-safety — Lint Stripe webhook handlers. 544 downloads in 30 days."></picture></a>
-<a href="https://www.npmjs.com/package/create-bullmq-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-create-bullmq-app-dark.svg"><img width="274" src="./assets/profile/npm-create-bullmq-app-light.svg" alt="create-bullmq-app — Scaffold a TypeScript job queue. 554 downloads in 30 days."></picture></a>
+<a href="https://www.npmjs.com/package/claim-once"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-claim-once-dark.svg"><img width="274" src="./assets/profile/npm-claim-once-light.svg" alt="claim-once — Deduplicate Redis jobs. 332 downloads in 30 days."></picture></a>
+<a href="https://www.npmjs.com/package/llm-pacer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-llm-pacer-dark.svg"><img width="274" src="./assets/profile/npm-llm-pacer-light.svg" alt="llm-pacer — Limit LLM requests across workers. 510 downloads in 30 days."></picture></a>
+<a href="https://www.npmjs.com/package/secret-blast-radius"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-secret-blast-radius-dark.svg"><img width="274" src="./assets/profile/npm-secret-blast-radius-light.svg" alt="secret-blast-radius — Audit npm install exposure. 847 downloads in 30 days."></picture></a>
+<a href="https://www.npmjs.com/package/webhook-crash-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-webhook-crash-lab-dark.svg"><img width="274" src="./assets/profile/npm-webhook-crash-lab-light.svg" alt="webhook-crash-lab — Replay failed webhook deliveries. 737 downloads in 30 days."></picture></a>
+<a href="https://www.npmjs.com/package/webhook-crash-lab-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-webhook-crash-lab-mcp-dark.svg"><img width="274" src="./assets/profile/npm-webhook-crash-lab-mcp-light.svg" alt="webhook-crash-lab-mcp — Test webhooks from an AI agent. 901 downloads in 30 days."></picture></a>
+<a href="https://www.npmjs.com/package/eslint-plugin-webhook-safety"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-eslint-plugin-webhook-safety-dark.svg"><img width="274" src="./assets/profile/npm-eslint-plugin-webhook-safety-light.svg" alt="eslint-plugin-webhook-safety — Lint Stripe webhook handlers. 538 downloads in 30 days."></picture></a>
+<a href="https://www.npmjs.com/package/create-bullmq-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-create-bullmq-app-dark.svg"><img width="274" src="./assets/profile/npm-create-bullmq-app-light.svg" alt="create-bullmq-app — Scaffold a TypeScript job queue. 544 downloads in 30 days."></picture></a>
 <a href="https://www.npmjs.com/package/eslint-plugin-bullmq"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-eslint-plugin-bullmq-dark.svg"><img width="274" src="./assets/profile/npm-eslint-plugin-bullmq-light.svg" alt="eslint-plugin-bullmq — Catch BullMQ worker mistakes. 528 downloads in 30 days."></picture></a>
-<a href="https://www.npmjs.com/package/zod-india"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-zod-india-dark.svg"><img width="274" src="./assets/profile/npm-zod-india-light.svg" alt="zod-india — Validate Indian IDs and payments. 641 downloads in 30 days."></picture></a>
+<a href="https://www.npmjs.com/package/zod-india"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/npm-zod-india-dark.svg"><img width="274" src="./assets/profile/npm-zod-india-light.svg" alt="zod-india — Validate Indian IDs and payments. 625 downloads in 30 days."></picture></a>
 </p>
 <!-- /profile:npm -->
 
